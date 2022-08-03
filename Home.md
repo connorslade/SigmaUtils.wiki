@@ -1,4 +1,4 @@
 # Sigma Utils
 
-- [Modules]()
-- [Commands]()
+- [Modules](Modules)
+- [Commands](Commands)
