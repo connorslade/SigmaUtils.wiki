@@ -6,7 +6,6 @@ Some commands take some time to run and in order to not freeze the game they sta
 `/util about`
 
 Prints the version of SigmaUtils.
-Ex: `Σ] Sigma Utils v0.1`
 
 ## Chat
 
@@ -30,7 +29,6 @@ Lets you get info and save images from maps.
 You must be looking at or holding a filled map for this command to run.
 
 The info sub command tells you the map ID, scale and if it is locked.
-
 The save sub command saves the map to your screenshots folder with the name of `map_<MAP_ID>.png`.
 
 ## Run
