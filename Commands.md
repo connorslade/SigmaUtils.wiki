@@ -1,30 +1,28 @@
-# Commands
-
 Sigma utils has a command system that can be accessed with the `/util <SUB_CMD> [OPTIONS...]`.
 Some commands take some time to run and in order to not freeze the game they start async tasks.
 
-### About
+## About
 
 `/util about`
 
 Prints the version of SigmaUtils.
 Ex: `Σ] Sigma Utils v0.1`
 
-### Chat
+## Chat
 
 `/util chat <MESSAGE>`
 
 Sends your text as a chat message.
 This can be used to send chat messages that start with slash on some servers.
 
-### Fotd
+## Fotd
 
 `/util fotd`
 
 Gets the fact of the day from [fotd.connorcode.com](https://fotd.connorcode.com/).
 Because this request can take some time it starts an async [task](#task).
 
-### Map
+## Map
 
 `/util map (info | save)`
 
@@ -35,7 +33,7 @@ The info sub command tells you the map ID, scale and if it is locked.
 
 The save sub command saves the map to your screenshots folder with the name of `map_<MAP_ID>.png`.
 
-### Run
+## Run
 
 `/util run <FORMAT_STRING> [COOLDOWN]`
 
@@ -75,14 +73,14 @@ Available formatters:
 
 In the future I plan to add support for transformers referencing used formatters and more formatters.
 
-### Save
+## Save
 
 `/util save`
 
 Saves the clients settings.
 This command is useful because the commands that alter module state (en/disabled + config) don't save the client config.
 
-### Set
+## Set
 
 `/util set <MODULE> <SETTING> <VALUE>`
 
@@ -91,7 +89,7 @@ EX: `/util set camera_distance distance 15`
 
 The config changes aren't automatically saves, you must use [`/util save`](#save) to do that.
 
-### Task
+## Task
 
 `/util task (list | kill <UUID> | stop <UUID>)`
 
@@ -104,7 +102,7 @@ This will only work if the task stops itself after receiving the message.
 If a task doesn't stop with the stop sub command you can try killing it with `/util task kill <UUID>`.
 This sub command just kills the task.
 
-### Toggle
+## Toggle
 
 `/util toggle <MODULE> <VALUE>`
 
