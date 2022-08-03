@@ -53,22 +53,16 @@
 
 ## Rendering
 
-### 
-### 
-### 
-### 
-### 
-
-    "rendering.Deadmau5Ears",
-    "rendering.DisableShadows",
-    "rendering.FlippedEntities",
-    "rendering.FullBright",
-    "rendering.GlowingPlayers",
-    "rendering.NoArmor",
-    "rendering.NoBreakParticles",
-    "rendering.NoDarkSky",
-    "rendering.NoFog",
-    "rendering.NoParticles",
-    "rendering.NoWorldBorder",
-    "rendering.ShowInvisibleEntities",
-    "rendering.Zoom"
+### Deadmau5Ears
+### DisableShadows
+### FlippedEntities
+### FullBright
+### GlowingPlayers
+### NoArmor
+### NoBreakParticles
+### NoDarkSky
+### NoFog
+### NoParticles
+### NoWorldBorder
+### ShowInvisibleEntities
+### Zoom
