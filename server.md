@@ -1,0 +1,129 @@
+Note: All modules have a default `enabled` and `keybind` setting which is not listed here.
+
+# AutoVoidTrade
+
+Automatically perform void trading [EXPERIMENTAL]
+
+<details>
+<summary>Settings (3)</summary>
+<br>
+
+> ## General
+>
+> ### Delay - Integer
+>
+> The delay in ticks between teleporting and trading
+>
+> ### Trade Index - Integer
+>
+> The index of the slot in the villager's trade list. (1 is the first slot)
+>
+> ### Villager Distance - Integer
+>
+> The distance from the player that the villager must be to trade with them
+>
+</details>
+
+# BadlionTimers
+
+Shows badlion timers in the HUD
+
+<details>
+<summary>Settings (4)</summary>
+<br>
+
+> ## General
+>
+> ### Time Format - Enum<TimeFormat>
+>
+> The format of the time played. (HMS = Hours:Minutes:Seconds) (BestFit = 5 seconds, 3 hours
+>
+> #### Options
+>
+> - HMS
+> - BestFit
+> ## Hud
+>
+> ### Color - Enum<Color>
+>
+> The color of the text
+>
+> #### Options
+>
+> - Black
+> - DarkBlue
+> - DarkGreen
+> - DarkAqua
+> - DarkRed
+> - DarkPurple
+> - Gold
+> - Gray
+> - DarkGray
+> - Blue
+> - Green
+> - Aqua
+> - Red
+> - LightPurple
+> - Yellow
+> - White
+> ### Location - Enum<Location>
+>
+> The location of this hud element. Auto will inherit the location from the 'Hud' module
+>
+> #### Options
+>
+> - Auto
+> - TopLeft
+> - TopRight
+> - BottomRight
+> - BottomLeft
+> ### Order - Integer
+>
+> The order of the hud module
+>
+</details>
+
+# ItemShortcuts
+
+Lets you switch to your weapon or wool with a keybind. Future plans to let you select different item types.
+
+<details>
+<summary>Settings (2)</summary>
+<br>
+
+> ## Shortcuts
+>
+> ### Weapon Shortcut - Keybinding
+>
+> Shortcut to switch to your weapon
+>
+> ### Wool Shortcut - Keybinding
+>
+> Shortcut to switch to your wool
+>
+</details>
+
+# PlayerHistory
+
+Logs every player you see on servers. Kinda cool. [EXPERIMENTAL]
+
+# VictoryMute
+
+Automatically mute the game when you finish a game of bedwars on hypixel
+
+<details>
+<summary>Settings (2)</summary>
+<br>
+
+> ## General
+>
+> ### Reduction - Double
+>
+> Reduction in volume when muted (Percentage)
+>
+> ### Victory Regex - String
+>
+> Regex to match victory messages
+>
+</details>
+
