@@ -1,6 +1,1 @@
-# Sigma Utils
-
-To open the GUI use the Σ butten on the main screen or press `u` ingame.
-
-- [Modules](Modules)
-- [Commands](Commands)
+To open the GUI use the Σ button on the main screen or press <kbd>u</kbd> in game. You can read the documentation on the [modules](https://github.com/Basicprogrammer10/SigmaUtils/wiki/Modules) here.
