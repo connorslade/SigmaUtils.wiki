@@ -1,5 +1,3 @@
-Note: All modules have a default `enabled` and `keybind` setting which is not listed here.
-
 # Notifications
 
 Shows a message in the (C)hat, (A)ction bar or (T)oast for various events.

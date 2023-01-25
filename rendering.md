@@ -1,5 +1,3 @@
-Note: All modules have a default `enabled` and `keybind` setting which is not listed here.
-
 # AllowShowBarrier
 
 Allows for showing the barrier / light particle when not in creative or holding the item

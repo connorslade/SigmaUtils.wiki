@@ -1,5 +1,3 @@
-Note: All modules have a default `enabled` and `keybind` setting which is not listed here.
-
 # AutoVoidTrade
 
 Automatically perform void trading [EXPERIMENTAL]
