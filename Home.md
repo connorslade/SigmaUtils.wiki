@@ -1,1 +1,1 @@
-To open the GUI use the Σ button on the main screen or press <kbd>u</kbd> in game. You can read the documentation on the [modules](https://github.com/Basicprogrammer10/SigmaUtils/wiki/Modules) here.
+For a basic overview of SigmaUtils, check out the repo README [here](https://github.com/Basicprogrammer10/SigmaUtils). Here you can read the documentation on the [modules](https://github.com/Basicprogrammer10/SigmaUtils/wiki/Modules) or on [commands](https://github.com/Basicprogrammer10/SigmaUtils/wiki/Commands).
