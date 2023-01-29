@@ -7,3 +7,4 @@
     - [Chat](https://github.com/Basicprogrammer10/SigmaUtils/wiki/Chat)
     - [Meta](https://github.com/Basicprogrammer10/SigmaUtils/wiki/Meta)
     - [Server](https://github.com/Basicprogrammer10/SigmaUtils/wiki/Server)
+- [Commands](https://github.com/Basicprogrammer10/SigmaUtils/wiki/Commands)
