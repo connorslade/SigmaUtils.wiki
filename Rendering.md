@@ -20,7 +20,7 @@ Disables all entity shadows
 >
 > Entities to disable shadows for. Whitelisting an entities will make it not render shadows.
 >
-> ### Filter Type - Enum<FilterType>
+> ### Filter Type - Enum\<FilterType\>
 >
 > Whether to blacklist or whitelist entities.
 >
@@ -64,7 +64,7 @@ Always render entities upside down!
 >
 > Entities to render flipped. Whitelisting an entities will make it not render flipped.
 >
-> ### Filter Type - Enum<FilterType>
+> ### Filter Type - Enum\<FilterType\>
 >
 > Whether to blacklist or whitelist entities.
 >
@@ -104,7 +104,7 @@ Dont render armor. Its that simple.
 >
 > Entities to disable armor rendering on. Whitelisting an entities will make it not render armor.
 >
-> ### Filter Type - Enum<FilterType>
+> ### Filter Type - Enum\<FilterType\>
 >
 > Whether to blacklist or whitelist entities.
 >
@@ -120,7 +120,7 @@ Disables rendering block break particles
 
 # NoDarkSky
 
-Disables the black sky effect when your camera is under y63
+Disables the black sky effect when your camera is under sea level
 
 # NoFog
 
@@ -144,7 +144,7 @@ Lets you particles from rendering.
 
 > ## General
 >
-> ### Filter Type - Enum<FilterType>
+> ### Filter Type - Enum\<FilterType\>
 >
 > Weather to whitelist or blacklist particles.
 >
@@ -172,7 +172,7 @@ Render all invisible entities
 >
 > Entities show while invisible. Whitelisting an entities will make it not render flipped.
 >
-> ### Filter Type - Enum<FilterType>
+> ### Filter Type - Enum\<FilterType\>
 >
 > Whether to blacklist or whitelist entities.
 >
@@ -191,7 +191,7 @@ Render all invisible entities
 Adds in-game titles to different *things*
 
 <details>
-<summary>Settings (13)</summary>
+<summary>Settings (12)</summary>
 <br>
 
 > ## General
@@ -204,7 +204,7 @@ Adds in-game titles to different *things*
 >
 > No description provided.
 >
-> ### Text Color - Enum<Color>
+> ### Text Color - Enum\<Color\>
 >
 > The color of the text. (who would have thought)
 >
@@ -226,11 +226,7 @@ Adds in-game titles to different *things*
 > - LightPurple
 > - Yellow
 > - White
-> ### Text Shadow - Boolean
->
-> Whether or not to show a shadow under the text
->
-> ### Time Format - Enum<TimeFormat>
+> ### Time Format - Enum\<TimeFormat\>
 >
 > The formatting used for displaying relative times.
 >

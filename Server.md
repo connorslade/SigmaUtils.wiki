@@ -32,7 +32,7 @@ Shows badlion timers in the HUD
 
 > ## General
 >
-> ### Time Format - Enum<TimeFormat>
+> ### Time Format - Enum\<TimeFormat\>
 >
 > The format of the time played. (HMS = Hours:Minutes:Seconds) (BestFit = 5 seconds, 3 hours
 >
@@ -42,7 +42,7 @@ Shows badlion timers in the HUD
 > - BestFit
 > ## Hud
 >
-> ### Color - Enum<Color>
+> ### Color - Enum\<Color\>
 >
 > The color of the text
 >
@@ -64,7 +64,7 @@ Shows badlion timers in the HUD
 > - LightPurple
 > - Yellow
 > - White
-> ### Location - Enum<Location>
+> ### Location - Enum\<Location\>
 >
 > The location of this hud element. Auto will inherit the location from the 'Hud' module
 >

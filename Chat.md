@@ -34,7 +34,3 @@ Removes the signatures sent with chat messages from (1.19+)
 
 Removes the ability of the server to hide previously sent chat messages.
 
-# PrivateMessageNotifier
-
-Shows a chat alert when a private message is detected. This is a byproduct of the chat signing system.
-

@@ -8,7 +8,7 @@ Shows the biome you are currently located within on the HUD
 
 > ## Hud
 >
-> ### Color - Enum<Color>
+> ### Color - Enum\<Color\>
 >
 > The color of the text
 >
@@ -30,7 +30,7 @@ Shows the biome you are currently located within on the HUD
 > - LightPurple
 > - Yellow
 > - White
-> ### Location - Enum<Location>
+> ### Location - Enum\<Location\>
 >
 > The location of this hud element. Auto will inherit the location from the 'Hud' module
 >
@@ -67,7 +67,7 @@ Adds a display on your screen showing your current location
 >
 > ## Hud
 >
-> ### Color - Enum<Color>
+> ### Color - Enum\<Color\>
 >
 > The color of the text
 >
@@ -89,7 +89,7 @@ Adds a display on your screen showing your current location
 > - LightPurple
 > - Yellow
 > - White
-> ### Location - Enum<Location>
+> ### Location - Enum\<Location\>
 >
 > The location of this hud element. Auto will inherit the location from the 'Hud' module
 >
@@ -100,7 +100,7 @@ Adds a display on your screen showing your current location
 > - TopRight
 > - BottomRight
 > - BottomLeft
-> ### Nether Color - Enum<Color>
+> ### Nether Color - Enum\<Color\>
 >
 > The color of the text
 >
@@ -138,7 +138,7 @@ Shows all the status effects you have the HUD
 
 > ## Hud
 >
-> ### Color - Enum<Color>
+> ### Color - Enum\<Color\>
 >
 > The color of the text
 >
@@ -160,7 +160,7 @@ Shows all the status effects you have the HUD
 > - LightPurple
 > - Yellow
 > - White
-> ### Location - Enum<Location>
+> ### Location - Enum\<Location\>
 >
 > The location of this hud element. Auto will inherit the location from the 'Hud' module
 >
@@ -187,7 +187,7 @@ Shows the current FPS in the HUD
 
 > ## Hud
 >
-> ### Color - Enum<Color>
+> ### Color - Enum\<Color\>
 >
 > The color of the text
 >
@@ -209,7 +209,7 @@ Shows the current FPS in the HUD
 > - LightPurple
 > - Yellow
 > - White
-> ### Location - Enum<Location>
+> ### Location - Enum\<Location\>
 >
 > The location of this hud element. Auto will inherit the location from the 'Hud' module
 >
@@ -236,7 +236,7 @@ The basic text hud that can be placed in the corners of the window
 
 > ## General
 >
-> ### Location - Enum<RealLocation>
+> ### Location - Enum\<RealLocation\>
 >
 > The location of the HUD stack
 >
@@ -258,7 +258,7 @@ Shows all enabled modules in the hud
 
 > ## General
 >
-> ### Filter Type - Enum<FilterType>
+> ### Filter Type - Enum\<FilterType\>
 >
 > Weather the module selector whitelists or blacklists modules.
 >
@@ -272,7 +272,7 @@ Shows all enabled modules in the hud
 >
 > ## Hud
 >
-> ### Color - Enum<Color>
+> ### Color - Enum\<Color\>
 >
 > The color of the text
 >
@@ -294,7 +294,7 @@ Shows all enabled modules in the hud
 > - LightPurple
 > - Yellow
 > - White
-> ### Location - Enum<Location>
+> ### Location - Enum\<Location\>
 >
 > The location of this hud element. Auto will inherit the location from the 'Hud' module
 >
@@ -321,7 +321,7 @@ Shows your ping
 
 > ## Hud
 >
-> ### Color - Enum<Color>
+> ### Color - Enum\<Color\>
 >
 > The color of the text
 >
@@ -343,7 +343,7 @@ Shows your ping
 > - LightPurple
 > - Yellow
 > - White
-> ### Location - Enum<Location>
+> ### Location - Enum\<Location\>
 >
 > The location of this hud element. Auto will inherit the location from the 'Hud' module
 >
@@ -376,7 +376,7 @@ Shows the server you are currently on in the HUD
 >
 > ## Hud
 >
-> ### Color - Enum<Color>
+> ### Color - Enum\<Color\>
 >
 > The color of the text
 >
@@ -398,7 +398,7 @@ Shows the server you are currently on in the HUD
 > - LightPurple
 > - Yellow
 > - White
-> ### Location - Enum<Location>
+> ### Location - Enum\<Location\>
 >
 > The location of this hud element. Auto will inherit the location from the 'Hud' module
 >
@@ -413,7 +413,7 @@ Shows the server you are currently on in the HUD
 >
 > The order of the hud module
 >
-> ### Server type color - Enum<Color>
+> ### Server type color - Enum\<Color\>
 >
 > The color of the text of the server type
 >
@@ -447,7 +447,7 @@ Shows your local time
 
 > ## Hud
 >
-> ### Color - Enum<Color>
+> ### Color - Enum\<Color\>
 >
 > The color of the text
 >
@@ -469,7 +469,7 @@ Shows your local time
 > - LightPurple
 > - Yellow
 > - White
-> ### Location - Enum<Location>
+> ### Location - Enum\<Location\>
 >
 > The location of this hud element. Auto will inherit the location from the 'Hud' module
 >
@@ -496,7 +496,7 @@ Shows how long your client has been open for this session
 
 > ## General
 >
-> ### Time Format - Enum<TimeFormat>
+> ### Time Format - Enum\<TimeFormat\>
 >
 > The format of the time played. (HMS = Hours:Minutes:Seconds) (BestFit = 5 seconds, 3 hours
 >
@@ -504,7 +504,7 @@ Shows how long your client has been open for this session
 >
 > - HMS
 > - BestFit
-> ### Time Since - Enum<TimeSince>
+> ### Time Since - Enum\<TimeSince\>
 >
 > The time since when the time played should be calculated
 >
@@ -516,7 +516,7 @@ Shows how long your client has been open for this session
 > - WorldCreate
 > ## Hud
 >
-> ### Color - Enum<Color>
+> ### Color - Enum\<Color\>
 >
 > The color of the text
 >
@@ -538,7 +538,7 @@ Shows how long your client has been open for this session
 > - LightPurple
 > - Yellow
 > - White
-> ### Location - Enum<Location>
+> ### Location - Enum\<Location\>
 >
 > The location of this hud element. Auto will inherit the location from the 'Hud' module
 >
@@ -571,7 +571,7 @@ Shows the servers TPS
 >
 > ## Hud
 >
-> ### Color - Enum<Color>
+> ### Color - Enum\<Color\>
 >
 > The color of the text
 >
@@ -593,7 +593,7 @@ Shows the servers TPS
 > - LightPurple
 > - Yellow
 > - White
-> ### Location - Enum<Location>
+> ### Location - Enum\<Location\>
 >
 > The location of this hud element. Auto will inherit the location from the 'Hud' module
 >
@@ -626,7 +626,7 @@ Adds a "Sigma Utils" watermark to the Hud
 >
 > ## Hud
 >
-> ### Color - Enum<Color>
+> ### Color - Enum\<Color\>
 >
 > The color of the text
 >
@@ -648,7 +648,7 @@ Adds a "Sigma Utils" watermark to the Hud
 > - LightPurple
 > - Yellow
 > - White
-> ### Location - Enum<Location>
+> ### Location - Enum\<Location\>
 >
 > The location of this hud element. Auto will inherit the location from the 'Hud' module
 >

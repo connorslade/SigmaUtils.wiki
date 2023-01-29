@@ -34,10 +34,6 @@ Automatically writes text on signs you place. (/set auto_sign text "Hi")
 
 Displays the distance to the block you are looking at
 
-# CameraClip
-
-Lets your 3rd person camera clip through blocks
-
 # CameraDistance
 
 Sets how far away the 3rd person camera is
@@ -51,38 +47,6 @@ Sets how far away the 3rd person camera is
 > ### Distance - Double
 >
 > Camera Distance in blocks
->
-</details>
-
-# FakeVanilla
-
-Reports to be a vanilla client when joining servers
-
-<details>
-<summary>Settings (1)</summary>
-<br>
-
-> ## General
->
-> ### brand - String
->
-> No description provided.
->
-</details>
-
-# ForceFly
-
-Forces the client to allow you to fly ingame.
-
-<details>
-<summary>Settings (1)</summary>
-<br>
-
-> ## General
->
-> ### flyTickCutoff - Integer
->
-> The amount of ticks to wait before dropping the player (to prevent getting kicked for flying)
 >
 </details>
 
@@ -112,7 +76,7 @@ Forces the weather of the client rendering. (C)lear, (R)ain, (T)hunder
 
 > ## General
 >
-> ### Weather - Enum<Weather>
+> ### Weather - Enum\<Weather\>
 >
 > The weather to force on the client side world
 >
@@ -213,7 +177,7 @@ Prints your coordinates on death
 
 # SoundControl
 
-Lets you control the volume of every sound event. Ground Control To Major Tom.
+Lets you control the volume of every sound event.
 
 <details>
 <summary>Settings (1)</summary>

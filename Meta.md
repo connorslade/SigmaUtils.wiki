@@ -8,7 +8,7 @@ Shows a message in the (C)hat, (A)ction bar or (T)oast for various events.
 
 > ## General
 >
-> ### Display - Enum<Display>
+> ### Display - Enum\<Display\>
 >
 > Where to display the notification.
 >
