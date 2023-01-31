@@ -34,6 +34,26 @@ Automatically writes text on signs you place. (/set auto_sign text "Hi")
 
 Displays the distance to the block you are looking at
 
+# BrandChanger
+
+Lets you change the brand reported to servers
+
+<details>
+<summary>Settings (1)</summary>
+<br>
+
+> ## General
+>
+> ### brand - String
+>
+> No description provided.
+>
+</details>
+
+# CameraClip
+
+Lets your 3rd person camera clip through blocks
+
 # CameraDistance
 
 Sets how far away the 3rd person camera is
