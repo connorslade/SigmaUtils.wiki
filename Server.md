@@ -1,7 +1,7 @@
 # AutoTradeCycle
 
 Automatically cycles a villager's trades until you get the desired trade. To use put a few workstations in your offhand and the tool to break it in your main hand. Enable the module and place the workstation.
-
+See it in action [here](https://cdn.discordapp.com/attachments/837875259092500493/1128781591708180510/java_MFuVkeZ5mi.mp4)
 
 <details>
 <summary>Settings (6)</summary>
@@ -46,7 +46,7 @@ Automatically cycles a villager's trades until you get the desired trade. To use
 # AutoVoidTrade
 
 Automatically performs void trading.
-
+Void trading is a method of Villager trading where you open the trade GUI, unload the Villager, then trade. Doing this will allow you to trade infinitely as the trade will never lock. To learn more, you can check out [Super Easy Void Trader | No Broken Bedrock | Tutorial](https://www.youtube.com/watch?v=82oPq0LkmYU) on YouTube.
 
 <details>
 <summary>Settings (5)</summary>
@@ -79,7 +79,7 @@ Automatically performs void trading.
 # BadlionTimers
 
 Shows badlion timers in the HUD
-
+The Badlion client has a feature where a server can define countdown timers that will be displayed on the HUD ([image](https://user-images.githubusercontent.com/50306817/215306367-3b2b640c-898e-401b-8ee2-c97e7879e4c8.png)). This module intercepts the timer packets and renders the timers in the SigmaUtils HUD.
 
 <details>
 <summary>Settings (4)</summary>
@@ -138,6 +138,8 @@ Shows badlion timers in the HUD
 
 # BridgeAnalysis
 
+**This module is in development** and will not be accessible in SigmaUtils releases.
+
 Downloads the wool bridges from the world after a game of hypixel bedwars.
 
 
@@ -164,7 +166,7 @@ Downloads the wool bridges from the world after a game of hypixel bedwars.
 # ItemShortcuts
 
 Lets you switch to your weapon or wool with a keybind. Future plans to let you select different item types.
-
+Useful for binging to a mouse button for quick access to your weapon or wool.
 
 <details>
 <summary>Settings (2)</summary>
@@ -185,12 +187,12 @@ Lets you switch to your weapon or wool with a keybind. Future plans to let you s
 # PlayerHistory
 
 Logs every player you see on servers. Kinda cool.
-
+Currently there is no way to view the player history, other than using NBT Explorer on the SigmaUtils/players.nbt file. In the future I may add an option for it to change the name color or of players you've seen before, which might be cool on big servers.
 
 # VictoryMute
 
 Automatically mute the game when you finish a game of bedwars on hypixel
-
+Kinda a weird module, I know. I made it because when a game of Bedwars on Hypixel it plays a lot of sounds and it gets annoying after a while. You can probably also use this module for other game modes by expanding the Regex.
 
 <details>
 <summary>Settings (2)</summary>

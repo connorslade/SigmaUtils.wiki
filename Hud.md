@@ -641,8 +641,8 @@ Shows the servers TPS
 
 # WatermarkHud
 
-Adds a "Sigma Utils" watermark to the Hud
-
+Adds a "Sigma Utils" watermark to the Hud.
+You can change the text to anything you want.
 
 <details>
 <summary>Settings (4)</summary>
