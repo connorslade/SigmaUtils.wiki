@@ -1,6 +1,6 @@
 # AutoTradeCycle
 
-Automatically cycles a villager's trades until you get the desired trade.To use put a few workstations in your offhand and the tool to break it in your main hand. Enable the module and place the workstation.
+Automatically cycles a villager's trades until you get the desired trade. To use put a few workstations in your offhand and the tool to break it in your main hand. Enable the module and place the workstation.
 
 
 <details>
@@ -9,7 +9,7 @@ Automatically cycles a villager's trades until you get the desired trade.To use 
 
 > ## Enchantment
 >
-> ### Enchantment - Unknown
+> ### Enchantment - Selector\<Enchantment\>
 >
 > The enchantments that will stop the cycling.
 >
@@ -25,15 +25,15 @@ Automatically cycles a villager's trades until you get the desired trade.To use 
 >
 > #### Options
 >
-> - EnchantedBook
-> - Item
+> - EnchantedBook - Looks for a specific enchantment on an enchanted book.
+> - Item - Looks for a specific item type.
 > ### Verbose - Boolean
 >
 > Print extra information to chat.
 >
 > ## Item
 >
-> ### Item - Unknown
+> ### Item - Selector\<Item\>
 >
 > The items that will stop the cycling.
 >
@@ -93,8 +93,8 @@ Shows badlion timers in the HUD
 >
 > #### Options
 >
-> - HMS
-> - BestFit
+> - HMS - Hours, minutes, seconds (HH:mm:ss)
+> - BestFit - Best time format (e.g. 1 minute, 2 days)
 > ## Hud
 >
 > ### Color - Enum\<Color\>

@@ -19,7 +19,7 @@ Disables all entity shadows
 
 > ## General
 >
-> ### Entities - List
+> ### Entities - List\<Entity\>
 >
 > Entities to disable shadows for. Whitelisting an entities will make it not render shadows.
 >
@@ -29,8 +29,8 @@ Disables all entity shadows
 >
 > #### Options
 >
-> - Blacklist
-> - Whitelist
+> - Blacklist - Only elements in the list will be targeted.
+> - Whitelist - All elements except those in the list will be targeted.
 </details>
 
 # EntityHighlight
@@ -48,7 +48,7 @@ Outlines entities through blocks
 >
 > Turns off when in F1 mode
 >
-> ### Glowing Entities - List
+> ### Glowing Entities - List\<Entity\>
 >
 > Edit which entities are highlighted and what color.
 >
@@ -65,7 +65,7 @@ Prevents rendering of entities
 
 > ## General
 >
-> ### Entities - List
+> ### Entities - List\<Entity\>
 >
 > Entities to disable rendering for. Whitelisting an entities will make it not render.
 >
@@ -75,8 +75,8 @@ Prevents rendering of entities
 >
 > #### Options
 >
-> - Blacklist
-> - Whitelist
+> - Blacklist - Only elements in the list will be targeted.
+> - Whitelist - All elements except those in the list will be targeted.
 </details>
 
 # FlippedEntities
@@ -90,7 +90,7 @@ Always render entities upside down!
 
 > ## General
 >
-> ### Entities - List
+> ### Entities - List\<Entity\>
 >
 > Entities to render flipped. Whitelisting an entities will make it not render flipped.
 >
@@ -100,8 +100,8 @@ Always render entities upside down!
 >
 > #### Options
 >
-> - Blacklist
-> - Whitelist
+> - Blacklist - Only elements in the list will be targeted.
+> - Whitelist - All elements except those in the list will be targeted.
 </details>
 
 # FullBright
@@ -132,7 +132,7 @@ Dont render armor. Its that simple.
 
 > ## General
 >
-> ### Entities - List
+> ### Entities - List\<Entity\>
 >
 > Entities to disable armor rendering on. Whitelisting an entities will make it not render armor.
 >
@@ -142,8 +142,8 @@ Dont render armor. Its that simple.
 >
 > #### Options
 >
-> - Blacklist
-> - Whitelist
+> - Blacklist - Only elements in the list will be targeted.
+> - Whitelist - All elements except those in the list will be targeted.
 </details>
 
 # NoBreakParticles
@@ -200,9 +200,9 @@ Lets you disable particles from rendering.
 >
 > #### Options
 >
-> - Blacklist
-> - Whitelist
-> ### Particles - List
+> - Blacklist - Only elements in the list will be targeted.
+> - Whitelist - All elements except those in the list will be targeted.
+> ### Particles - List\<\>
 >
 > No description provided.
 >
@@ -219,7 +219,7 @@ Render all invisible entities
 
 > ## General
 >
-> ### Entities - List
+> ### Entities - List\<Entity\>
 >
 > Entities show while invisible. Whitelisting an entities will make it not render flipped.
 >
@@ -229,8 +229,8 @@ Render all invisible entities
 >
 > #### Options
 >
-> - Blacklist
-> - Whitelist
+> - Blacklist - Only elements in the list will be targeted.
+> - Whitelist - All elements except those in the list will be targeted.
 > ### Opacity - Double
 >
 > Opacity of invisible entities.
@@ -258,8 +258,8 @@ Allows you to change the seed of the texture rotation hash function
 >
 > #### Options
 >
-> - Consistent
-> - Seeded
+> - Consistent - Uses the same rotation for every block
+> - Seeded - Uses a custom seed to generate a random rotation for each block. Default: 42317861
 > ### Seed - Integer
 >
 > The hash seed used in the 'Seeded' mode, and the value returned in the 'Consistent' mode.
@@ -313,9 +313,9 @@ Adds in-game titles to different *things*
 >
 > #### Options
 >
-> - Seconds
-> - BestFit
-> - Ticks
+> - Seconds - Ex: 182s
+> - BestFit - Ex: 2 Hours
+> - Ticks - Ex: 3640
 > ### Y Offset - Double
 >
 > Number of blocks to offset the text from the entity

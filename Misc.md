@@ -89,6 +89,7 @@ Displays the distance to the block you are looking at
 
 Lets you change the brand reported to servers
 
+
 <details>
 <summary>Settings (1)</summary>
 <br>
@@ -104,6 +105,7 @@ Lets you change the brand reported to servers
 # CameraClip
 
 Lets your 3rd person camera clip through blocks
+
 
 # CameraDistance
 
@@ -258,7 +260,7 @@ Cancels the specified packets.
 
 > ## General
 >
-> ### Client Packets - List
+> ### Client Packets - List\<Packet\>
 >
 > Packets to the client.
 >
@@ -266,7 +268,7 @@ Cancels the specified packets.
 >
 > Prints debug messages when a packet is canceled.
 >
-> ### Server Packets - List
+> ### Server Packets - List\<Packet\>
 >
 > Packets to the server.
 >
@@ -288,7 +290,7 @@ Lets you control the volume of every sound event.
 
 > ## General
 >
-> ### Sound Events - List
+> ### Sound Events - List\<SoundEvent\>
 >
 > No description provided.
 >

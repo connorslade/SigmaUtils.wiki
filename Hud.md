@@ -328,9 +328,9 @@ Shows all enabled modules in the hud
 >
 > #### Options
 >
-> - Blacklist
-> - Whitelist
-> ### Modules - List
+> - Blacklist - Only elements in the list will be targeted.
+> - Whitelist - All elements except those in the list will be targeted.
+> ### Modules - List\<Module\>
 >
 > Modules to display in the HUD.
 >
@@ -340,10 +340,10 @@ Shows all enabled modules in the hud
 >
 > #### Options
 >
-> - None
-> - SmallToLarge
-> - LargeToSmall
-> - Alphabetical
+> - None - Don't sort the module list
+> - SmallToLarge - Sort the module list by name length
+> - LargeToSmall - Sort the module list by name length
+> - Alphabetical - Sort the module list by alphabetical order
 > ## Hud
 >
 > ### Color - Enum\<Color\>
@@ -530,18 +530,18 @@ Shows how long your client has been open for this session
 >
 > #### Options
 >
-> - HMS
-> - BestFit
+> - HMS - Hours, minutes, seconds (HH:mm:ss)
+> - BestFit - Best time format (e.g. 1 minute, 2 days)
 > ### Time Since - Enum\<TimeSince\>
 >
 > The time since when the time played should be calculated
 >
 > #### Options
 >
-> - GameStart
-> - ServerJoin
-> - WorldLoad
-> - WorldCreate
+> - GameStart - The time since the client was opened
+> - ServerJoin - The time since the current server was joined
+> - WorldLoad - The time since the current world was loaded
+> - WorldCreate - The time since the current world was created (Uses world time)
 > ## Hud
 >
 > ### Color - Enum\<Color\>
