@@ -2,6 +2,7 @@
 
 Shows a message in the (C)hat, (A)ction bar or (T)oast for various events.
 
+
 <details>
 <summary>Settings (3)</summary>
 <br>
@@ -31,9 +32,11 @@ Shows a message in the (C)hat, (A)ction bar or (T)oast for various events.
 
 Opens the folder of this minecraft instance.
 
+
 # Padding
 
 Sets the padding of Sigma Utils gui elements
+
 
 <details>
 <summary>Settings (1)</summary>
@@ -50,6 +53,7 @@ Sets the padding of Sigma Utils gui elements
 # ToggleSound
 
 Plays a click sound when a module is en/disabled.
+
 
 <details>
 <summary>Settings (3)</summary>

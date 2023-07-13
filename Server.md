@@ -1,12 +1,62 @@
-# AutoVoidTrade
+# AutoTradeCycle
 
-Automatically perform void trading [EXPERIMENTAL]
+Automatically cycles a villager's trades until you get the desired trade.To use put a few workstations in your offhand and the tool to break it in your main hand. Enable the module and place the workstation.
+
 
 <details>
-<summary>Settings (3)</summary>
+<summary>Settings (6)</summary>
+<br>
+
+> ## Enchantment
+>
+> ### Enchantment - Unknown
+>
+> The enchantments that will stop the cycling.
+>
+> ### Enchantment Level - Integer
+>
+> The min level of the enchantment required.
+>
+> ## General
+>
+> ### Trade Type - Enum\<TradeType\>
+>
+> The type of trade to look for.
+>
+> #### Options
+>
+> - EnchantedBook
+> - Item
+> ### Verbose - Boolean
+>
+> Print extra information to chat.
+>
+> ## Item
+>
+> ### Item - Unknown
+>
+> The items that will stop the cycling.
+>
+> ### Item Amount - Integer
+>
+> The min amount of the item required.
+>
+</details>
+
+# AutoVoidTrade
+
+Automatically performs void trading.
+
+
+<details>
+<summary>Settings (5)</summary>
 <br>
 
 > ## General
+>
+> ### Auto Restart - Boolean
+>
+> Tries to automatically activate the void-trading water stream. This is just done by interacting with the block the player is looking at after trading.
 >
 > ### Delay - Integer
 >
@@ -18,6 +68,10 @@ Automatically perform void trading [EXPERIMENTAL]
 >
 > ### Villager Distance - Integer
 >
+> The distance from the player that the villager must be to be selected
+>
+> ### Villager Distance - Integer
+>
 > The distance from the player that the villager must be to trade with them
 >
 </details>
@@ -25,6 +79,7 @@ Automatically perform void trading [EXPERIMENTAL]
 # BadlionTimers
 
 Shows badlion timers in the HUD
+
 
 <details>
 <summary>Settings (4)</summary>
@@ -81,9 +136,35 @@ Shows badlion timers in the HUD
 >
 </details>
 
+# BridgeAnalysis
+
+Downloads the wool bridges from the world after a game of hypixel bedwars.
+
+
+<details>
+<summary>Settings (3)</summary>
+<br>
+
+> ## General
+>
+> ### End Regex - String
+>
+> Regex to match end messages. Triggers wdl.
+>
+> ### Save Location - String
+>
+> The folder to save the world downloads into.
+>
+> ### Server Regex - String
+>
+> Only run on servers whoes address matches the regex.
+>
+</details>
+
 # ItemShortcuts
 
 Lets you switch to your weapon or wool with a keybind. Future plans to let you select different item types.
+
 
 <details>
 <summary>Settings (2)</summary>
@@ -103,11 +184,13 @@ Lets you switch to your weapon or wool with a keybind. Future plans to let you s
 
 # PlayerHistory
 
-Logs every player you see on servers. Kinda cool. [EXPERIMENTAL]
+Logs every player you see on servers. Kinda cool.
+
 
 # VictoryMute
 
 Automatically mute the game when you finish a game of bedwars on hypixel
+
 
 <details>
 <summary>Settings (2)</summary>

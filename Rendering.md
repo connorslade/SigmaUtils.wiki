@@ -2,13 +2,16 @@
 
 Allows for showing the barrier / light particle when not in creative or holding the item
 
+
 # Deadmau5Ears
 
 Renders the Deadmau5 ears on every player
 
+
 # DisableShadows
 
 Disables all entity shadows
+
 
 <details>
 <summary>Settings (2)</summary>
@@ -34,6 +37,7 @@ Disables all entity shadows
 
 Outlines entities through blocks
 
+
 <details>
 <summary>Settings (2)</summary>
 <br>
@@ -50,9 +54,35 @@ Outlines entities through blocks
 >
 </details>
 
+# EntityNoRender
+
+Prevents rendering of entities
+
+
+<details>
+<summary>Settings (2)</summary>
+<br>
+
+> ## General
+>
+> ### Entities - List
+>
+> Entities to disable rendering for. Whitelisting an entities will make it not render.
+>
+> ### Filter Type - Enum\<FilterType\>
+>
+> Whether to blacklist or whitelist entities.
+>
+> #### Options
+>
+> - Blacklist
+> - Whitelist
+</details>
+
 # FlippedEntities
 
 Always render entities upside down!
+
 
 <details>
 <summary>Settings (2)</summary>
@@ -78,6 +108,7 @@ Always render entities upside down!
 
 There shall be no darkness
 
+
 <details>
 <summary>Settings (1)</summary>
 <br>
@@ -93,6 +124,7 @@ There shall be no darkness
 # NoArmor
 
 Dont render armor. Its that simple.
+
 
 <details>
 <summary>Settings (2)</summary>
@@ -118,25 +150,43 @@ Dont render armor. Its that simple.
 
 Disables rendering block break particles
 
+
 # NoDarkSky
 
 Disables the black sky effect when your camera is under sea level
 
+
 # NoFog
 
-Removes fog rendering
+Disables fog rendering
+
 
 # NoHurtTilt
 
 Disables the camera tilt on damage effect
 
+
 # NoWorldBorder
 
 Disables rendering the world border
 
+
+<details>
+<summary>Settings (1)</summary>
+<br>
+
+> ## General
+>
+> ### Disable on shrink - Boolean
+>
+> Will show the world border again if it shrinks. Will reset if you join another world or disable and re-enable.
+>
+</details>
+
 # ParticleControl
 
-Lets you particles from rendering.
+Lets you disable particles from rendering.
+
 
 <details>
 <summary>Settings (2)</summary>
@@ -162,6 +212,7 @@ Lets you particles from rendering.
 
 Render all invisible entities
 
+
 <details>
 <summary>Settings (3)</summary>
 <br>
@@ -186,9 +237,39 @@ Render all invisible entities
 >
 </details>
 
+# TextureRotations
+
+Allows you to change the seed of the texture rotation hash function
+
+
+<details>
+<summary>Settings (3)</summary>
+<br>
+
+> ## General
+>
+> ### Auto Refresh - Boolean
+>
+> Automatically rerender world when module is enabled / disabled.
+>
+> ### Mode - Enum\<Mode\>
+>
+> The mode this module will run in. Either disabled texture rotations, or uses the seed you provided.
+>
+> #### Options
+>
+> - Consistent
+> - Seeded
+> ### Seed - Integer
+>
+> The hash seed used in the 'Seeded' mode, and the value returned in the 'Consistent' mode.
+>
+</details>
+
 # Titles
 
 Adds in-game titles to different *things*
+
 
 <details>
 <summary>Settings (12)</summary>
@@ -275,11 +356,16 @@ Adds in-game titles to different *things*
 
 Zoom (Fov multiplier)
 
+
 <details>
-<summary>Settings (3)</summary>
+<summary>Settings (4)</summary>
 <br>
 
 > ## General
+>
+> ### Scroll Zoom - Boolean
+>
+> Makes the scroll wheal modify the zoom. (when in zoom mode)
 >
 > ### Zoom - Double
 >

@@ -2,6 +2,7 @@
 
 Shows the biome you are currently located within on the HUD
 
+
 <details>
 <summary>Settings (3)</summary>
 <br>
@@ -50,6 +51,7 @@ Shows the biome you are currently located within on the HUD
 # CoordinatesHud
 
 Adds a display on your screen showing your current location
+
 
 <details>
 <summary>Settings (6)</summary>
@@ -130,7 +132,8 @@ Adds a display on your screen showing your current location
 
 # EffectHud
 
-Shows all the status effects you have the HUD
+Shows all the status effects you have in the HUD
+
 
 <details>
 <summary>Settings (3)</summary>
@@ -181,6 +184,7 @@ Shows all the status effects you have the HUD
 
 Shows the current FPS in the HUD
 
+
 <details>
 <summary>Settings (3)</summary>
 <br>
@@ -230,11 +234,20 @@ Shows the current FPS in the HUD
 
 The basic text hud that can be placed in the corners of the window
 
+
 <details>
-<summary>Settings (1)</summary>
+<summary>Settings (3)</summary>
 <br>
 
 > ## General
+>
+> ### Background - Boolean
+>
+> Weather to render a background behind all hud elements.
+>
+> ### F3 Hide - Boolean
+>
+> Hide the HUD when the F3 menu is open
 >
 > ### Location - Enum\<RealLocation\>
 >
@@ -248,12 +261,63 @@ The basic text hud that can be placed in the corners of the window
 > - BottomLeft
 </details>
 
+# LocalTimeHud
+
+Shows your local time
+
+
+<details>
+<summary>Settings (3)</summary>
+<br>
+
+> ## Hud
+>
+> ### Color - Enum\<Color\>
+>
+> The color of the text
+>
+> #### Options
+>
+> - Black
+> - DarkBlue
+> - DarkGreen
+> - DarkAqua
+> - DarkRed
+> - DarkPurple
+> - Gold
+> - Gray
+> - DarkGray
+> - Blue
+> - Green
+> - Aqua
+> - Red
+> - LightPurple
+> - Yellow
+> - White
+> ### Location - Enum\<Location\>
+>
+> The location of this hud element. Auto will inherit the location from the 'Hud' module
+>
+> #### Options
+>
+> - Auto
+> - TopLeft
+> - TopRight
+> - BottomRight
+> - BottomLeft
+> ### Order - Integer
+>
+> The order of the hud module
+>
+</details>
+
 # ModuleHud
 
 Shows all enabled modules in the hud
 
+
 <details>
-<summary>Settings (5)</summary>
+<summary>Settings (6)</summary>
 <br>
 
 > ## General
@@ -270,6 +334,16 @@ Shows all enabled modules in the hud
 >
 > Modules to display in the HUD.
 >
+> ### Sort - Enum\<Sort\>
+>
+> The way to sort modules in the list.
+>
+> #### Options
+>
+> - None
+> - SmallToLarge
+> - LargeToSmall
+> - Alphabetical
 > ## Hud
 >
 > ### Color - Enum\<Color\>
@@ -313,7 +387,8 @@ Shows all enabled modules in the hud
 
 # PingHud
 
-Shows your ping
+Shows your ping on the HUD
+
 
 <details>
 <summary>Settings (3)</summary>
@@ -363,6 +438,7 @@ Shows your ping
 # ServerHud
 
 Shows the server you are currently on in the HUD
+
 
 <details>
 <summary>Settings (5)</summary>
@@ -437,58 +513,10 @@ Shows the server you are currently on in the HUD
 > - White
 </details>
 
-# LocalTimeHud
-
-Shows your local time
-
-<details>
-<summary>Settings (3)</summary>
-<br>
-
-> ## Hud
->
-> ### Color - Enum\<Color\>
->
-> The color of the text
->
-> #### Options
->
-> - Black
-> - DarkBlue
-> - DarkGreen
-> - DarkAqua
-> - DarkRed
-> - DarkPurple
-> - Gold
-> - Gray
-> - DarkGray
-> - Blue
-> - Green
-> - Aqua
-> - Red
-> - LightPurple
-> - Yellow
-> - White
-> ### Location - Enum\<Location\>
->
-> The location of this hud element. Auto will inherit the location from the 'Hud' module
->
-> #### Options
->
-> - Auto
-> - TopLeft
-> - TopRight
-> - BottomRight
-> - BottomLeft
-> ### Order - Integer
->
-> The order of the hud module
->
-</details>
-
 # TimePlayedHud
 
 Shows how long your client has been open for this session
+
 
 <details>
 <summary>Settings (5)</summary>
@@ -559,6 +587,7 @@ Shows how long your client has been open for this session
 
 Shows the servers TPS
 
+
 <details>
 <summary>Settings (4)</summary>
 <br>
@@ -613,6 +642,7 @@ Shows the servers TPS
 # WatermarkHud
 
 Adds a "Sigma Utils" watermark to the Hud
+
 
 <details>
 <summary>Settings (4)</summary>
