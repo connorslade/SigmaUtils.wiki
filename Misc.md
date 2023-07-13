@@ -89,7 +89,6 @@ Displays the distance to the block you are looking at
 
 Lets you change the brand reported to servers
 
-
 <details>
 <summary>Settings (1)</summary>
 <br>
@@ -105,7 +104,6 @@ Lets you change the brand reported to servers
 # CameraClip
 
 Lets your 3rd person camera clip through blocks
-
 
 # CameraDistance
 
