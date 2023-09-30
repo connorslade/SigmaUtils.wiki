@@ -4,7 +4,7 @@ Automatically cycles a villager's trades until you get the desired trade. To use
 See it in action [here](https://cdn.discordapp.com/attachments/837875259092500493/1128781591708180510/java_MFuVkeZ5mi.mp4)
 
 <details>
-<summary>Settings (6)</summary>
+<summary>Settings (8)</summary>
 <br>
 
 > ## Enchantment
@@ -19,6 +19,10 @@ See it in action [here](https://cdn.discordapp.com/attachments/83787525909250049
 >
 > ## General
 >
+> ### Alert Sound - Boolean
+>
+> Play a sound when the trade is found.
+>
 > ### Trade Type - Enum\<TradeType\>
 >
 > The type of trade to look for.
@@ -30,6 +34,10 @@ See it in action [here](https://cdn.discordapp.com/attachments/83787525909250049
 > ### Verbose - Boolean
 >
 > Print extra information to chat.
+>
+> ### Villager Distance - Integer
+>
+> The distance from the player that the villager must be to be selected
 >
 > ## Item
 >
@@ -49,7 +57,7 @@ Automatically performs void trading.
 Void trading is a method of Villager trading where you open the trade GUI, unload the Villager, then trade. Doing this will allow you to trade infinitely as the trade will never lock. To learn more, you can check out [Super Easy Void Trader | No Broken Bedrock | Tutorial](https://www.youtube.com/watch?v=82oPq0LkmYU) on YouTube.
 
 <details>
-<summary>Settings (5)</summary>
+<summary>Settings (4)</summary>
 <br>
 
 > ## General
@@ -65,10 +73,6 @@ Void trading is a method of Villager trading where you open the trade GUI, unloa
 > ### Trade Index - Integer
 >
 > The index of the slot in the villager's trade list. (1 is the first slot)
->
-> ### Villager Distance - Integer
->
-> The distance from the player that the villager must be to be selected
 >
 > ### Villager Distance - Integer
 >

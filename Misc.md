@@ -192,6 +192,11 @@ Forces the weather of the client rendering. (C)lear, (R)ain, (T)hunder
 > - THUNDER
 </details>
 
+# InediblePlantables
+
+Right-clicking non-farmland blocks won't start eating plantable crops. Useful for manual farming. You can still eat the plantables by eating them while not looking at a block.
+You can Current Plantables: Potatoes, Carrots and Sweet Berries
+
 # NoCooldown
 
 Lets you disable built in cool-downs.

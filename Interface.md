@@ -129,7 +129,7 @@ Random interface tweaks.
 Currently has four tweaks: 'Audio Mute Button', 'Valid Session', 'No Realms', and 'Fast Doll'. Audio Mute Button puts a Mute button for the games audio next to the Music & Sounds button in Options. Valid Session put a bit of text on the top right corner of the Multiplayer Server selector that says if your current session is valid or not. No Realms removes the Realms button from the title screen (because who uses Realms). And Fast Doll renders the little inventory player model at full speed, making it look less choppy.
 
 <details>
-<summary>Settings (4)</summary>
+<summary>Settings (6)</summary>
 <br>
 
 > ## General
@@ -145,6 +145,14 @@ Currently has four tweaks: 'Audio Mute Button', 'Valid Session', 'No Realms', an
 > ### No Realms - Boolean
 >
 > Hides the 'Realms' button on the title screen.
+>
+> ### Persistent Crafting Book Search - Boolean
+>
+> Makes the search bar in the crafting book persistent
+>
+> ### Unmasked Doll - Boolean
+>
+> Makes the inventory player model render without masking it into the little box. This is the behavior before 1.20.2.
 >
 > ### Valid Session - Boolean
 >
