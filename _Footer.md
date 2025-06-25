@@ -1,1 +1,1 @@
-[download](https://github.com/Basicprogrammer10/SigmaUtils/releases) | [issues](https://github.com/Basicprogrammer10/SigmaUtils/issues) | [contact](https://connorcode.com/contact)
+[download](https://github.com/connorslade/SigmaUtils/releases) | [issues](https://github.com/connorslade/SigmaUtils/issues) | [contact](https://connorcode.com)
